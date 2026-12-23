@@ -1,0 +1,24 @@
+name: Update nights
+
+on:
+  schedule:
+    - cron: "37 2 * * *" # 8:07 am IST, after the portfolio updates its data
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          curl -fsSL https://raw.githubusercontent.com/kukganesh/kukganesh.github.io/main/data.json -o /tmp/data.json
+          python3 scripts/nights.py /tmp/data.json
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || { git commit -m "Update nights" && git push; }
