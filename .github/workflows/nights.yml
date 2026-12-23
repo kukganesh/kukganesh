@@ -2,7 +2,9 @@ name: Update nights
 
 on:
   schedule:
-    - cron: "37 2 * * *" # 8:07 am IST, after the portfolio updates its data
+    # every 6 hours, 30 minutes after the portfolio updates its data
+    # 2:17 am, 8:17 am, 2:17 pm and 8:17 pm IST
+    - cron: "47 2,8,14,20 * * *"
   workflow_dispatch:
 
 permissions:
