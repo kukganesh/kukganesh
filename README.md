@@ -1,6 +1,5 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kukganesh/kukganesh/main/assets/hero-night-m.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/kukganesh/kukganesh/main/assets/hero-dawn-m.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/kukganesh/kukganesh/main/assets/hero-night-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kukganesh/kukganesh/main/assets/hero-night.svg">
   <img src="https://raw.githubusercontent.com/kukganesh/kukganesh/main/assets/hero-dawn.svg" width="100%" alt="Kotyala Uma Karthikeya Ganesh. Python backends, React frontends, and RAG on local models. Third year at IIIT Sri City, open to backend and full-stack internships.">
 </picture>
